@@ -1,0 +1,33 @@
+{
+  "files": {
+    "main.css": "/static/css/main.75968474.css",
+    "main.js": "/static/js/main.3eb123dc.js",
+    "static/js/787.88b2200b.chunk.js": "/static/js/787.88b2200b.chunk.js",
+    "static/media/header.jpg": "/static/media/header.ee18b70223c1af72a9e8.jpg",
+    "static/media/Pantalla de inicio.png": "/static/media/Pantalla de inicio.18eb6e727005047aa06c.png",
+    "static/media/Perfil del parqueadero.png": "/static/media/Perfil del parqueadero.0069da56564228e1bbfa.png",
+    "static/media/bootstrap-icons.woff?": "/static/media/bootstrap-icons.1295669cd4e305c97f2c.woff",
+    "static/media/bootstrap-icons.woff2?": "/static/media/bootstrap-icons.92ea18a81d737146ff04.woff2",
+    "static/media/Juan.jpg": "/static/media/Juan.f434e7e0ec29d3950d9a.jpg",
+    "static/media/Maicol.jpg": "/static/media/Maicol.20530663ac5959ad1f92.jpg",
+    "static/media/BD.png": "/static/media/BD.1d6a60b8a1615e0df107.png",
+    "static/media/Dayan.jpg": "/static/media/Dayan.f5b8ebd792f90c65993a.jpg",
+    "static/media/person-f-5.webp": "/static/media/person-f-5.e4c519cc502f64c44344.webp",
+    "static/media/python.png": "/static/media/python.210431ec4bbaa1edaef3.png",
+    "static/media/Angel.jpg": "/static/media/Angel.4d32499aee77b8f370f2.jpg",
+    "static/media/Codigo2.png": "/static/media/Codigo2.4a7f9208b06f96a8c3c3.png",
+    "static/media/Codigo1.png": "/static/media/Codigo1.18411c3c46477217e87b.png",
+    "static/media/person-m-9.webp": "/static/media/person-m-9.40f3630eb1f64b65b6bf.webp",
+    "static/media/Agregar vehiculo.png": "/static/media/Agregar vehiculo.ed7655aeeadf54a78544.png",
+    "static/media/mysql.jpg": "/static/media/mysql.4a578f93cf7689f439ac.jpg",
+    "static/media/bootstrap.jpg": "/static/media/bootstrap.4faa9642a924b43d2afe.jpg",
+    "index.html": "/index.html",
+    "main.75968474.css.map": "/static/css/main.75968474.css.map",
+    "main.3eb123dc.js.map": "/static/js/main.3eb123dc.js.map",
+    "787.88b2200b.chunk.js.map": "/static/js/787.88b2200b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.75968474.css",
+    "static/js/main.3eb123dc.js"
+  ]
+}
